@@ -1,5 +1,7 @@
 # EthioTelegram
 
+[Developer portfolio](https://github.com/birukmhari-a11y) · [All repositories](https://github.com/birukmhari-a11y?tab=repositories)
+
 An Android messaging app inspired by Telegram, designed with Ethiopian users in mind.
 
 ## Project overview
@@ -8,7 +10,7 @@ The project explores mobile messaging, an AI assistant integration, and notifica
 
 ## Status
 
-This repository currently contains the project license. The application source and setup instructions are not included here yet.
+The application source and setup instructions are not included here yet.
 
 ## License
 
