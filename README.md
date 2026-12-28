@@ -1,6 +1,6 @@
 # EthioTelegram
 
-[Developer portfolio](https://github.com/birukmhari-a11y) · [All repositories](https://github.com/birukmhari-a11y?tab=repositories)
+[Developer portfolio](https://github.com/birukmehari) · [All repositories](https://github.com/birukmehari?tab=repositories)
 
 An Android messaging app inspired by Telegram, designed with Ethiopian users in mind.
 
